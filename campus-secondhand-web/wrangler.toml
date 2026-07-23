@@ -1,0 +1,9 @@
+name = "campus-secondhand-web"
+compatibility_date = "2024-09-23"
+
+# Cloudflare Pages: build output lives in dist/ (produced by `npm run build`).
+pages_build_output_dir = "dist"
+
+# Environment variable consumed by functions/api/[[path]].js
+[vars]
+BACKEND_URL = "https://www.zjpnb.dpdns.org"
